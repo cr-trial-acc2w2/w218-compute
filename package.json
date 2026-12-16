@@ -1,0 +1,11 @@
+{
+  "name": "w218-compute",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fixture repo for CodeRabbit compute fixtures",
+  "main": "routes/echo.js",
+  "scripts": {
+    "test": "node test/config.test.js"
+  },
+  "dependencies": {}
+}
